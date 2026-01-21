@@ -1,0 +1,2 @@
+# AI-Powered-Interview-Guide-Using-ZSL-and-Hybrid-Techniques
+AI-Powered Interview Guide uses Zero-Shot Learning and hybrid AI techniques to generate and evaluate interview questions for unseen roles and skills. By combining NLP, semantic similarity, and rule-based methods, the system delivers personalized, scalable, and unbiased interview support across diverse domains with improved efficiency and accuracy.
